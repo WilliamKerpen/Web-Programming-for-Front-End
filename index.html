@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/carregarDados.js" defer></script>
+
+
+    <title>DB-Z</title>
+</head>
+<body>
+    <header>
+        <div>
+            <h1><a href="index.html">DBZ</a></h1>
+        </div>
+
+<!--Menu-->
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">☰</label>
+
+        <nav>
+            <ul>
+                <li><a href="#historia">Resumo</a></li>
+                <li><a href="#personagens">Personagens</a></li>
+                <!--<li><a href="#mundos">Mundos</a></li>-->
+                <li><a href="#sobre_nos">Sobre Nós</a></li>
+            </ul>
+        </nav>
+
+
+    </header>
+
+        <!--Campo de Busca-->
+    <div class="search">
+        <input type="text" id="searchInput" placeholder="Buscar personagem...">
+        <button id="btnBuscar">Buscar</button>
+
+    </div>
+
+    <main>
+        <section id="historia" class="dragonball-resumo">
+       
+            <h2>Resumo Cronológico de Dragon Ball</h2>
+
+            <img src="./img/dbz-pequeno.png">
+
+            <h3>Origem da Obra</h3>
+                    
+            <p>
+            <strong>Dragon Ball</strong> foi criado por Akira Toriyama e começou como mangá em <strong>1984</strong>,
+            publicado na revista <em>Weekly Shonen Jump</em>. A obra foi inspirada no clássico chinês 
+            <em>Jornada ao Oeste</em>, misturando artes marciais, humor, fantasia e ficção científica.
+            </p>
+            
+            <ul>
+                <li><strong>1984–1995 — Mangá original:</strong> publicação dos 519 capítulos que deram origem à franquia.</li>
+                <li><strong>1986–1989 — Dragon Ball:</strong> primeira adaptação animada, com Goku criança e suas aventuras iniciais.</li>
+                <li><strong>1989–1996 — Dragon Ball Z:</strong> continuação direta, apresentando as sagas dos Sayajins, Freeza, Cell e Majin Boo.</li>
+                <li><strong>1996–1997 — Dragon Ball GT:</strong> série derivada criada pela Toei Animation, sem base direta no mangá.</li>
+                <li><strong>2009–2015 — Dragon Ball Kai:</strong> versão remasterizada e mais fiel ao mangá, sem episódios fillers.</li>
+                <li><strong>2015–2018 — Dragon Ball Super:</strong> continuação oficial após Majin Boo, expandindo o multiverso.</li>
+                <li><strong>2018–2024 — Super Dragon Ball Heroes:</strong> série promocional baseada no jogo de cartas.</li>
+                <li><strong>2024–2025 — Dragon Ball Daima:</strong> nova série com envolvimento direto de Toriyama.</li>
+            </ul>
+
+            <h3>Chegada ao Brasil</h3>
+            <p>
+                Embora exibido no Japão desde 1986, <strong>Dragon Ball chegou ao Brasil no início dos anos 2000</strong>,
+                quando a TV Globo começou a transmitir <strong>Dragon Ball Z</strong>. A partir daí, tornou-se um fenômeno
+                nacional e ajudou a popularizar os animes no país.
+            </p>
+                    
+            <h3>Resumo Final</h3>
+            <p>
+                Dragon Ball nasceu como mangá em 1984, virou anime em 1986 e evoluiu por diversas fases, como 
+                <strong>Dragon Ball, Dragon Ball Z, GT, Kai, Super</strong> e <strong>Daima</strong>. No Brasil, sua 
+                popularização ocorreu nos anos 2000, marcando gerações e consolidando a franquia como uma das mais 
+                influentes da história dos animes.
+            </p>      
+
+        </section>
+        
+        <section id="personagens">
+
+            <h2>Personagens</h2>
+
+            <div class="cards-container">
+
+            <!--    <div class="card">
+                    <h2>Goku Criança</h2>
+
+                    <figure>
+                        <img class="card-img" src="./img/dbz-pequeno.png">
+                    </figure>
+
+                    <div class="info-personagem">
+                        <p>
+                            <span>Mundo: </span>
+                            <span class="planeta">Terra</span>
+                        </p>
+
+                        <p>
+                            <span>Ki: </span>
+                            <span class="ki">6.000</span>
+                        </p>
+                    </div>
+                </div>
+                -->
+            </div>
+        <!--MODAL QUANDO CLICADO JS-->
+            <div id="modal" class="modal hidden">
+                <div class="modal-content">
+
+                    <span id="closeModal" class="close">X</span>
+                    <img id="modalImg" />
+
+                    <h2 id="modalName"></h2>
+
+                    <p><strong>Ki:</strong> <span id="modalKi"></span></p>
+                    <p><strong>Raça:</strong> <span id="modalRace"></span></p>
+                    <p><strong>Mais sobre o Personagem:</strong> <span id="modalDescriprion"></span></p>
+
+                </div>
+            </div>
+        </section>
+
+
+     <!-- NAO USEI, POIS A API NAO TINHA AS INFORMACOES DE MUNDOS =)  
+         <section id="mundos">
+            <h2>Mundos</h2>
+
+
+            <div class="cards-container-mundo">
+
+                <div class="card-mundo">
+                    <h2>Terra</h2>
+                    <figure>
+                        <img class="img-mundo" src="./img/dbz-pequeno.png">
+                    </figure>
+
+                    </div>
+           
+            </div>
+        </section>
+         -->
+
+         <p id="msgNaoEncontrado">
+            Personagem não localizado
+        </p>    
+
+
+    </main>
+    
+<footer id="sobre_nos">
+
+    <div class="footer-conteudo">
+
+        <h3>Sobre o Projeto</h3>
+
+        <p>
+            Desenvolvido como projeto acadêmico no curso de
+            Análise e Desenvolvimento de Sistemas pela faculdade FECAF.
+        </p>
+        <p>Com a utilizacao da API: https://web.dragonball-api.com/</p>
+
+        <p class="autor">
+            Desenvolvido por <strong>William Kerpen</strong>
+        </p>
+
+        <div class="social">
+
+            <a 
+                href="https://linkedin.com/in/WilliamKerpen"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <img src="./img/linkedin.png" alt="LinkedIn">
+                <span>LinkedIn</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+    
+</body>
+</html>
